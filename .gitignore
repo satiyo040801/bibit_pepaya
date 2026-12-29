@@ -1,0 +1,42 @@
+# --- Environment & Kredensial Sensitif ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- File Upload Pengguna & Cache Runtime (Data Sensitif / Dinamis) ---
+storage/cache/*
+!storage/cache/.gitkeep
+storage/bukti_pembayaran/*
+!storage/bukti_pembayaran/.gitkeep
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep
+assets/images/avatars/*
+!assets/images/avatars/.gitkeep
+
+# --- Backup Database (Berpotensi berisi data pelanggan & berukuran besar) ---
+database/backup_*.sql
+*.sql.gz
+*.dump
+
+# --- Log & File Sementara ---
+*.log
+error_log
+php_errors.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# --- Dependency Managers (jika nanti ditambahkan) ---
+vendor/
+node_modules/
+
+# --- Sistem Operasi & IDE/Editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.sublime-workspace
